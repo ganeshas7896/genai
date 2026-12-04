@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI/ML Learning Hub</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<section id="auth" class="auth hidden"><div class="box">
+  <h1 id="atitle">Log in</h1><p>Learn AI and ML, step by step.</p>
+  <label>Username<input id="u" autocomplete="username" placeholder="e.g. Ravi or arunKumar"></label>
+  <label>Password<input id="p" type="password" autocomplete="current-password" placeholder="At least 6 characters"></label>
+  <div class="msg" id="msg" role="alert"></div>
+  <button class="btn" id="go">Log in</button>
+  <p style="margin:14px 0 0"><span id="sw">No account?</span> <button class="link" id="swb">Create one</button></p>
+  <button class="theme-toggle icon-button" id="tt0" type="button" aria-label="Switch theme"></button>
+</div></section>
+<div id="app" class="hidden">
+  <header><button class="btn ghost" id="menu" aria-label="Topics">☰</button>
+    <h2>AI/ML Learning Hub</h2><span class="who" id="who"></span>
+    <button class="theme-toggle icon-button" id="tt" type="button" aria-label="Switch theme"></button><button class="btn" id="out">Log out</button></header>
+  <div class="layout"><nav id="nav" aria-label="Topics"></nav><main id="main"></main></div>
+</div>
+<div id="notice" class="notice" role="status" aria-live="polite"></div>
+<script src="topics.js"></script><script src="app.js"></script>
+</body></html>
